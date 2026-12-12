@@ -1,4 +1,4 @@
-![GitHub Stats](./profile/stats.svg)
+![GitHub Stats](https://raw.githubusercontent.com/lnwnrng/lnwnrng/2b5d84981224ec68a53c2f6471653e07190d9ead/profile/stats.svg)
 ![Top Langs](./profile/top-langs.svg)
 
 
